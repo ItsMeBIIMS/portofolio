@@ -105,3 +105,55 @@ if (document.readyState === 'loading') {
 } else {
     initScrollEffects();
 }
+
+// Tombol Ke Beranda
+function initScrollEffects() {
+    const header = document.getElementById('main-header');
+    const scrollIndicator = document.getElementById('scroll-indicator');
+    const homeBtn = document.getElementById('btn-to-home');
+
+    function handleScroll() {
+        const scrollPos = window.scrollY || document.documentElement.scrollTop || 0;
+
+        // Efek background header saat di-scroll
+        if (header) {
+            if (scrollPos > 40) {
+                header.classList.add('header-scrolled');
+            } else {
+                header.classList.remove('header-scrolled');
+            }
+        }
+
+        //Tukar tampilan
+        if (scrollPos > 50) {
+            // Sembunyikan tombol "Scroll ke bawah"
+            if (scrollIndicator) {
+                scrollIndicator.classList.add('opacity-0', 'pointer-events-none');
+            }
+            // Munculkan tombol
+            if (homeBtn) {
+                homeBtn.classList.remove('opacity-0', 'pointer-events-none', 'translate-y-4');
+                homeBtn.classList.add('opacity-100', 'translate-y-0');
+            }
+        } else {
+            // Munculkan kembali tombol "Scroll ke bawah"
+            if (scrollIndicator) {
+                scrollIndicator.classList.remove('opacity-0', 'pointer-events-none');
+            }
+            // Sembunyikan tombol
+            if (homeBtn) {
+                homeBtn.classList.add('opacity-0', 'pointer-events-none', 'translate-y-4');
+                homeBtn.classList.remove('opacity-100', 'translate-y-0');
+            }
+        }
+    }
+
+    window.addEventListener('scroll', handleScroll, { passive: true });
+    handleScroll();
+}
+
+if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initScrollEffects);
+} else {
+    initScrollEffects();
+}
