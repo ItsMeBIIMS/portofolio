@@ -1,36 +1,52 @@
 <!-- NAVIGATION BAR -->
-    <header class="fixed top-0 left-0 right-0 z-50 bg-transparent transition-all duration-300">
-        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
-            <!-- Menu Desktop -->
-            <nav class="hidden md:flex items-center space-x-8 text-sm font-semibold text-slate-600">
-                <a href="#home" class="text-blue-600 transition-colors">Home</a>
-                <a href="#about" class="hover:text-blue-600 transition-colors">About</a>
-                <a href="#experience" class="hover:text-blue-600 transition-colors">Experience</a>
-                <a href="#project" class="hover:text-blue-600 transition-colors">Works</a>
-                <a href="#contact" class="hover:text-blue-600 transition-colors">Contact</a>
-            </nav>
+<header id="main-header" class="fixed top-0 left-0 right-0 z-50 bg-transparent transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+        <!-- Menu Desktop -->
+        <nav class="hidden md:flex items-center space-x-8 text-sm font-semibold text-slate-300">
+            <a href="#home" class="nav-link-item text-blue-400 hover:text-blue-300 transition-colors" data-i18n="nav_home">Home</a>
+            <a href="#about" class="nav-link-item hover:text-blue-400 transition-colors" data-i18n="nav_about">About</a>
+            <a href="#experience" class="nav-link-item hover:text-blue-400 transition-colors" data-i18n="nav_experience">Experience</a>
+            <a href="#project" class="nav-link-item hover:text-blue-400 transition-colors" data-i18n="nav_works">Works</a>
+            <a href="#contact" class="nav-link-item hover:text-blue-400 transition-colors" data-i18n="nav_contact">Contact</a>
+        </nav>
 
-            <!-- Tombol CV-->
-            <div class="hidden md:block">
-                <a href="cv/BimaCV.pdf" class="bg-blue-600 text-white px-6 py-2.5 rounded-full text-sm font-semibold hover:bg-blue-700 transition-all">
-                    Curriculum Vitae
-                </a>
-            </div>
+        <!-- Bagian Kanan: Bahasa & CV (Bersebelahan) -->
+        <div class="hidden md:flex items-center gap-3">
+            <!-- Tombol Auto Rubah Bahasa -->
+            <button id="btn-lang-toggle" class="flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-bold border border-white/20 hover:border-blue-400 text-white bg-slate-900/60 hover:bg-slate-900/80 backdrop-blur-md transition-all shadow-sm" title="Ubah Bahasa / Switch Language">
+                <i class="fa-solid fa-globe text-blue-400"></i>
+                <span id="lang-label" class="tracking-wider">ID</span>
+            </button>
 
-            <!-- Tombol Mobile Menu-->
-            <button id="mobile-menu-btn" class="md:hidden text-2xl text-slate-700 focus:outline-none">
+            <!-- Tombol Curriculum Vitae-->
+            <a href="cv/BimaCV.pdf" target="_blank" rel="noopener noreferrer" type="application/pdf" class="bg-blue-600 hover:bg-blue-700 text-white px-5 py-2.5 rounded-full text-sm font-semibold transition-all hover:scale-105 active:scale-95 duration-200 shadow-sm flex items-center gap-2">
+                <i class="fa-regular fa-file-pdf text-xs"></i>
+                <span>Curriculum Vitae</span>
+            </a>
+        </div>
+
+        <!-- Tombol Untuk Mobile Navigasi (Bahasa) -->
+        <div class="flex items-center gap-2 md:hidden">
+            <!-- Tombol Auto Rubah Bahasa -->
+            <button id="mobile-btn-lang" class="flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-bold border border-white/20 text-white bg-slate-900/60 backdrop-blur-md">
+                <i class="fa-solid fa-globe text-blue-400 text-xs"></i>
+                <span id="mobile-lang-label">ID</span>
+            </button>
+
+            <!-- Tombol Hamburger -->
+            <button id="mobile-menu-btn" class="text-2xl text-white focus:outline-none ml-1">
                 <i class="fa-solid fa-bars"></i>
             </button>
         </div>
+    </div>
 
-        <!-- Mobile Menu Container -->
-        <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-slate-100 px-6 py-4 space-y-3">
-            <a href="#home" class="block text-blue-600 font-medium">Home</a>
-            <a href="#about" class="block text-slate-600 font-medium">About</a>
-            <a href="#experience" class="block text-slate-600 font-medium">Experience</a>
-            <a href="#project" class="block text-slate-600 font-medium">Works</a>
-            <a href="#contact" class="block text-slate-600 font-medium">Contact</a>
-            <!-- Tombol ke CV-->
-            <a href="cv/BimaCV.pdf" target="_blank" class="block text-center bg-blue-600 text-white py-2 rounded-lg font-medium">Curriculum Vitae</a>
-        </div>
-    </header>
+    <!-- Menu Dalam Bentuk Container -->
+    <div id="mobile-menu" class="hidden md:hidden bg-slate-900/95 backdrop-blur-md border-b border-slate-800 px-6 py-4 space-y-3 shadow-xl">
+        <a href="#home" class="block text-blue-400 font-medium" data-i18n="nav_home">Home</a>
+        <a href="#about" class="block text-slate-300 font-medium" data-i18n="nav_about">About</a>
+        <a href="#experience" class="block text-slate-300 font-medium" data-i18n="nav_experience">Experience</a>
+        <a href="#project" class="block text-slate-300 font-medium" data-i18n="nav_works">Works</a>
+        <a href="#contact" class="block text-slate-300 font-medium" data-i18n="nav_contact">Contact</a>
+        <a href="cv/BimaCV.pdf" target="_blank" class="block text-center bg-blue-600 text-white py-2 rounded-lg font-medium">Curriculum Vitae</a>
+    </div>
+</header>
