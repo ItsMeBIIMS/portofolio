@@ -109,7 +109,7 @@ function updateCategoryLabel() {
     }
 }
 
-// 2. Deteksi Otomatis Bahasa
+// Deteksi Otomatis Bahasa
 let currentLang = localStorage.getItem('portfolio_lang');
 if (!currentLang) {
     const browserLang = (navigator.language || navigator.userLanguage || '').toLowerCase();
@@ -142,7 +142,7 @@ function updateLangUI() {
     if (mobileLabel) mobileLabel.textContent = currentLang.toUpperCase();
 }
 
-// 3. Memuat Template Fetc
+// Memuat Template Fetc
 function loadTemplate(url, placeholderId) {
     return fetch(url)
         .then(response => response.text())
@@ -192,7 +192,7 @@ document.addEventListener('DOMContentLoaded', () => {
     applyLanguage(currentLang);
 });
 
-// 4. Efek Dinamis
+// Efek Dinamis
 let roles = [
     "Data Analyst",
     "Data Visualizer",
@@ -254,7 +254,7 @@ function updateTypingRoles() {
     setTimeout(typeEffect, 1000);
 })();
 
-// 5. Efek Scroll Navbar & Scroll Indicator
+//  Efek Scroll Navbar & Scroll Indicator
 window.addEventListener('scroll', () => {
     const header = document.getElementById('main-header');
     if (header) {
@@ -275,7 +275,7 @@ window.addEventListener('scroll', () => {
     }
 });
 
-// 6. Filter Kategori Tools & Dropdown Logic
+// Filter Kategori Tools & Dropdown 
 function filterTools(category) {
     currentToolCategory = category;
     updateCategoryLabel();
@@ -340,7 +340,6 @@ function initToolsDropdown() {
         }
     });
 
-    // Default ke 'all' saat pertama kali dimuat
     filterTools('all');
 }
 
