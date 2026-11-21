@@ -1,12 +1,3 @@
-// ==========================================================================
-// BIMA SAKTI — PORTFOLIO CONTROLLER
-// Fitur: Permanen Mode Gelap (Dark Mode Only) & Auto Language Switcher (ID/EN)
-// ==========================================================================
-
-// Kunci tema secara permanen ke Mode Gelap
-document.documentElement.classList.add('dark');
-
-// 1. Kamus Terjemahan Lengkap (Bilingual Dictionary)
 const translations = {
     id: {
         nav_home: "Beranda",
@@ -82,7 +73,7 @@ const translations = {
     }
 };
 
-// 2. Deteksi Otomatis Bahasa (Auto Language Detection)
+// 2. Deteksi Otomatis Bahasa
 let currentLang = localStorage.getItem('portfolio_lang');
 if (!currentLang) {
     const browserLang = (navigator.language || navigator.userLanguage || '').toLowerCase();
@@ -114,7 +105,7 @@ function updateLangUI() {
     if (mobileLabel) mobileLabel.textContent = currentLang.toUpperCase();
 }
 
-// 3. Memuat Template Dinamis dengan Fetch
+// 3. Memuat Template Fetc
 function loadTemplate(url, placeholderId) {
     return fetch(url)
         .then(response => response.text())
@@ -128,9 +119,9 @@ function loadTemplate(url, placeholderId) {
         .catch(err => console.error(`Gagal memuat ${url}:`, err));
 }
 
-// Muat template header
+// template header
 loadTemplate('template/header.html', 'header-placeholder').then(() => {
-    // Menu mobile toggle
+    // Menu mobile
     const btnMenu = document.getElementById('mobile-menu-btn');
     const menu = document.getElementById('mobile-menu');
     if (btnMenu && menu) {
@@ -152,19 +143,19 @@ loadTemplate('template/header.html', 'header-placeholder').then(() => {
     updateLangUI();
 });
 
-// Muat template konten lainnya
+// Template konten
 loadTemplate('template/experience.html', 'experience-placeholder');
 loadTemplate('template/project.html', 'project-placeholder');
 loadTemplate('template/contact.html', 'contact-placeholder');
 loadTemplate('template/footer.html', 'footer-placeholder');
 
-// Terapkan bahasa awal saat DOM siap
+// Terapkan bahasa awal saat DOM sia
 document.addEventListener('DOMContentLoaded', () => {
     document.documentElement.classList.add('dark');
     applyLanguage(currentLang);
 });
 
-// 4. Efek Typing Dinamis (Mendukung ID & EN)
+// 4. Efek Dinamis
 let roles = [
     "Data Analyst",
     "Data Visualizer",
