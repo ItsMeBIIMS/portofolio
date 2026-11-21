@@ -60,52 +60,6 @@ function updateTypingRoles() {
     setTimeout(typeEffect, 1000);
 })();
 
-// Efek Scroll Navbar, Scroll Indicator & Back to Top
-function initScrollEffects() {
-    const header = document.getElementById('main-header');
-    const scrollIndicator = document.getElementById('scroll-indicator');
-    const backToTopBtn = document.getElementById('back-to-top');
-
-    function onScroll() {
-        const scrollPos = window.scrollY || document.documentElement.scrollTop || document.body.scrollTop || 0;
-
-        if (header) {
-            if (scrollPos > 40) {
-                header.classList.add('header-scrolled');
-            } else {
-                header.classList.remove('header-scrolled');
-            }
-        }
-
-        if (scrollIndicator) {
-            if (scrollPos > 50) {
-                scrollIndicator.classList.add('opacity-0', 'pointer-events-none');
-            } else {
-                scrollIndicator.classList.remove('opacity-0', 'pointer-events-none');
-            }
-        }
-
-        if (backToTopBtn) {
-            if (scrollPos > 300) {
-                backToTopBtn.classList.remove('opacity-0', 'pointer-events-none', 'translate-y-4');
-                backToTopBtn.classList.add('opacity-100', 'translate-y-0');
-            } else {
-                backToTopBtn.classList.add('opacity-0', 'pointer-events-none', 'translate-y-4');
-                backToTopBtn.classList.remove('opacity-100', 'translate-y-0');
-            }
-        }
-    }
-
-    window.addEventListener('scroll', onScroll, { passive: true });
-    onScroll();
-}
-
-if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', initScrollEffects);
-} else {
-    initScrollEffects();
-}
-
 // Tombol Ke Beranda
 function initScrollEffects() {
     const header = document.getElementById('main-header');
