@@ -65,6 +65,55 @@
             </a>
         </div>
 
+        <!-- Siluet DFD -->
+        <div class="w-full max-w-2xl mx-auto px-6 mt-12 -mb-[32vh] opacity-25 pointer-events-none select-none z-10 flex justify-center">
+            <svg viewBox="0 0 600 280" class="w-full h-auto text-blue-400" fill="none" stroke="currentColor" stroke-width="1.5">
+                <!-- External (Data Source) -->
+                <rect x="30" y="105" width="110" height="55" rx="6" stroke-dasharray="4 3" />
+                <line x1="30" y1="118" x2="140" y2="118" opacity="0.5" />
+                <circle cx="42" cy="111.5" r="2" fill="currentColor" />
+                <circle cx="50" cy="111.5" r="2" fill="currentColor" />
+
+                <!-- Panah dariProses 1 -->
+                <path d="M 140 132.5 L 210 132.5" />
+                <polygon points="215,132.5 206,128 206,137" fill="currentColor" />
+
+                <!-- Proses Utama DFD -->
+                <circle cx="265" cy="132.5" r="48" />
+                <path d="M 222 115 L 308 115" opacity="0.6" />
+                <circle cx="265" cy="132.5" r="54" stroke-dasharray="3 4" opacity="0.5" />
+
+                <!-- Panah ke Data Store ) -->
+                <path d="M 265 84.5 L 265 42 L 350 42" />
+                <polygon points="355,42 346,37.5 346,46.5" fill="currentColor" />
+
+                <!-- Simbol Data Store DFD -->
+                <path d="M 360 22 L 520 22" />
+                <path d="M 360 62 L 520 62" />
+                <line x1="385" y1="22" x2="385" y2="62" />
+
+                <!-- Panah dari Proses ke Output -->
+                <path d="M 313 132.5 L 395 132.5" />
+                <polygon points="400,132.5 391,128 391,137" fill="currentColor" />
+
+                <!-- (Dashboard / Report) -->
+                <rect x="405" y="95" width="145" height="75" rx="8" />
+                <rect x="420" y="135" width="14" height="22" rx="2" fill="currentColor" opacity="0.3" />
+                <rect x="442" y="122" width="14" height="35" rx="2" fill="currentColor" opacity="0.4" />
+                <rect x="464" y="112" width="14" height="45" rx="2" fill="currentColor" opacity="0.5" />
+                <polyline points="492,145 508,130 522,136 538,115" stroke-width="2" />
+
+                <!-- Panah ke Data Log / Archive -->
+                <path d="M 265 180.5 L 265 225 L 350 225" />
+                <polygon points="355,225 346,220.5 346,229.5" fill="currentColor" />
+
+                <!-- Simbol Data Store-->
+                <path d="M 360 205 L 520 205" />
+                <path d="M 360 245 L 520 245" />
+                <line x1="385" y1="205" x2="385" y2="245" />
+            </svg>
+        </div>
+
         <!-- Siluet Flowchart-->
         <div class="flowchart-bg absolute inset-0 opacity-10 pointer-events-none z-0"></div>
 
