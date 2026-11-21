@@ -1,11 +1,19 @@
+/* ==========================================================================
+   BIMA SAKTI — CUSTOM STYLING (PERMANENT DARK MODE)
+   ========================================================================== */
+
 /* Font Utama */
 body {
     font-family: 'Poppins', sans-serif;
+    background-color: #0b1120 !important;
+    color: #f1f5f9 !important;
 }
 
 /* Background Foto Hero Section */
 .hero-bg {
-    background-image: linear-gradient(to right, rgba(15, 23, 42, 0.95), rgba(15, 23, 42, 0.85)), url('../img/fotobebas1.jpeg');
+    background-image: linear-gradient(to right, rgba(11, 17, 32, 0.95), rgba(15, 23, 42, 0.88)), url('../img/fotobebas1.jpeg');
+    background-size: cover;
+    background-position: center;
 }
 
 /* Siluet Flowchart Latar Belakang */
@@ -21,4 +29,75 @@ body {
     background-size: contain;
     background-repeat: no-repeat;
     background-position: right;
+}
+
+/* Header saat di-scroll */
+header.header-scrolled {
+    background-color: rgba(11, 17, 32, 0.9) !important;
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.6);
+}
+
+/* Section Backgrounds */
+#experience,
+#contact {
+    background-color: #0f172a !important;
+    border-color: rgba(255, 255, 255, 0.08) !important;
+}
+
+#project {
+    background-color: #0b1120 !important;
+}
+
+/* Card & Surface Containers */
+.bg-white {
+    background-color: #1e293b !important;
+    border-color: rgba(255, 255, 255, 0.08) !important;
+    color: #f1f5f9 !important;
+    box-shadow: 0 4px 20px -2px rgba(0, 0, 0, 0.4) !important;
+}
+
+/* Text Colors */
+.text-slate-900,
+.text-slate-800 {
+    color: #f8fafc !important;
+}
+
+.text-slate-600 {
+    color: #cbd5e1 !important;
+}
+
+.text-slate-400 {
+    color: #94a3b8 !important;
+}
+
+/* Backgrounds */
+.bg-slate-100 {
+    background-color: rgba(255, 255, 255, 0.08) !important;
+    color: #cbd5e1 !important;
+}
+
+.bg-blue-50 {
+    background-color: rgba(37, 99, 235, 0.2) !important;
+    color: #60a5fa !important;
+}
+
+.border-slate-100 {
+    border-color: rgba(255, 255, 255, 0.08) !important;
+}
+
+/* Mobile Dark */
+#mobile-menu {
+    background-color: #0f172a !important;
+    border-color: rgba(255, 255, 255, 0.1) !important;
+}
+
+#mobile-menu a {
+    color: #cbd5e1 !important;
+}
+
+#mobile-menu a.text-blue-600 {
+    color: #60a5fa !important;
 }
