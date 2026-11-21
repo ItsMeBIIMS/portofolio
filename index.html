@@ -89,33 +89,79 @@
                         </p>
                     </div>
 
-                    <!-- Daftar Keahlian -->
+                    <!-- Daftar Tools & Tombol Filter-->
                     <div class="border-t border-white/10 pt-6">
-                        <h4 class="text-sm font-bold text-white uppercase tracking-wider mb-4" data-i18n="about_tools">Tools</h4>
-                        <div class="flex flex-wrap gap-4">
-                            <span class="flex items-center space-x-2 bg-white/5 border border-white/10 px-4 py-2.5 rounded-xl shadow-sm text-sm font-medium text-slate-300 hover:border-blue-400 hover:bg-white/10 transition-all">
-                                <i class="fab fa-python text-blue-400 text-base"></i>
-                                <span>Python</span>
-                            </span>
-                            <span class="flex items-center space-x-2 bg-white/5 border border-white/10 px-4 py-2.5 rounded-xl shadow-sm text-sm font-medium text-slate-300 hover:border-blue-400 hover:bg-white/10 transition-all">
+                        <div class="flex flex-wrap items-center gap-3 mb-5">
+                            <!-- Teks Judul Tools -->
+                            <h4 class="text-sm font-bold text-white uppercase tracking-wider" data-i18n="about_tools">
+                                Tools
+                            </h4>
+
+                            <!-- Tombol Kecil di Samping Tulisan Tools -->
+                            <button id="tools-toggle-btn" type="button" title="Filter Kategori" class="flex items-center justify-center w-7 h-7 rounded-lg bg-white/10 hover:bg-blue-600/30 border border-white/15 hover:border-blue-400 text-slate-300 hover:text-white transition-all active:scale-95">
+                                <i id="tools-toggle-icon" class="fa-solid fa-chevron-right text-[11px] transition-transform duration-300"></i>
+                            </button>
+
+                            <!-- Daftar Kategori tools yang Muncul ke Samping saat Tombol Ditekan -->
+                            <div id="tools-category-bar" class="hidden flex-wrap items-center gap-2 transition-all duration-300">
+                                <button type="button" class="tool-filter-option px-3 py-1.5 rounded-xl text-xs font-bold bg-blue-600 text-white border border-blue-400 transition-all" data-category="all" data-i18n="tools_opt_all">
+                                    Semua
+                                </button>
+                                <button type="button" class="tool-filter-option px-3 py-1.5 rounded-xl text-xs font-semibold bg-white/5 text-slate-300 hover:text-white hover:bg-white/10 border border-white/10 transition-all" data-category="analytics">
+                                    Data Analytics
+                                </button>
+                                <button type="button" class="tool-filter-option px-3 py-1.5 rounded-xl text-xs font-semibold bg-white/5 text-slate-300 hover:text-white hover:bg-white/10 border border-white/10 transition-all" data-category="database">
+                                    Database
+                                </button>
+                                <button type="button" class="tool-filter-option px-3 py-1.5 rounded-xl text-xs font-semibold bg-white/5 text-slate-300 hover:text-white hover:bg-white/10 border border-white/10 transition-all" data-category="programming">
+                                    Programming
+                                </button>
+                                <button type="button" class="tool-filter-option px-3 py-1.5 rounded-xl text-xs font-semibold bg-white/5 text-slate-300 hover:text-white hover:bg-white/10 border border-white/10 transition-all" data-category="web">
+                                    Web Development
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Daftar Tools -->
+                        <div id="tools-list" class="flex flex-wrap gap-3.5">
+                            <!-- Data Analytics -->
+                            <span class="tool-badge flex items-center space-x-2.5 bg-white/5 border border-white/10 px-4 py-2.5 rounded-xl shadow-sm text-sm font-medium text-slate-300 hover:border-yellow-400 hover:bg-white/10 hover:scale-105 transition-all cursor-default" data-category="analytics">
                                 <i class="bi bi-bar-chart-fill text-yellow-500 text-base"></i>
                                 <span>Power BI</span>
+                                <span class="text-[10px] font-mono text-yellow-400/70 bg-yellow-400/10 px-1.5 py-0.5 rounded ml-1">Data Analytics</span>
                             </span>
-                            <span class="flex items-center space-x-2 bg-white/5 border border-white/10 px-4 py-2.5 rounded-xl shadow-sm text-sm font-medium text-slate-300 hover:border-blue-400 hover:bg-white/10 transition-all">
-                                <i class="fab fa-html5 text-orange-500 text-base"></i>
-                                <span>HTML</span>
+
+                            <span class="tool-badge flex items-center space-x-2.5 bg-white/5 border border-white/10 px-4 py-2.5 rounded-xl shadow-sm text-sm font-medium text-slate-300 hover:border-blue-400 hover:bg-white/10 hover:scale-105 transition-all cursor-default" data-category="analytics">
+                                <i class="fa-solid fa-chart-line text-blue-400 text-base"></i>
+                                <span>Google Looker Studio</span>
+                                <span class="text-[10px] font-mono text-blue-400/70 bg-blue-400/10 px-1.5 py-0.5 rounded ml-1">Data Analytics</span>
                             </span>
-                            <span class="flex items-center space-x-2 bg-white/5 border border-white/10 px-4 py-2.5 rounded-xl shadow-sm text-sm font-medium text-slate-300 hover:border-blue-400 hover:bg-white/10 transition-all">
-                                <i class="fa-solid fa-chart-line text-blue-300 text-base"></i>
-                                <span>Looker Studio</span>
-                            </span>
-                            <span class="flex items-center space-x-2 bg-white/5 border border-white/10 px-4 py-2.5 rounded-xl shadow-sm text-sm font-medium text-slate-300 hover:border-blue-400 hover:bg-white/10 transition-all">
-                                <i class="fa-regular fa-file-excel text-green-500 text-base"></i>
-                                <span>Microsoft Office</span>
-                            </span>
-                            <span class="flex items-center space-x-2 bg-white/5 border border-white/10 px-4 py-2.5 rounded-xl shadow-sm text-sm font-medium text-slate-300 hover:border-blue-400 hover:bg-white/10 transition-all">
+
+                            <!-- Database -->
+                            <span class="tool-badge flex items-center space-x-2.5 bg-white/5 border border-white/10 px-4 py-2.5 rounded-xl shadow-sm text-sm font-medium text-slate-300 hover:border-cyan-400 hover:bg-white/10 hover:scale-105 transition-all cursor-default" data-category="database">
                                 <i class="fa-solid fa-database text-cyan-400 text-base"></i>
-                                <span>SQL</span>
+                                <span>MySQL</span>
+                                <span class="text-[10px] font-mono text-cyan-400/70 bg-cyan-400/10 px-1.5 py-0.5 rounded ml-1">Database</span>
+                            </span>
+
+                            <!-- Programming -->
+                            <span class="tool-badge flex items-center space-x-2.5 bg-white/5 border border-white/10 px-4 py-2.5 rounded-xl shadow-sm text-sm font-medium text-slate-300 hover:border-blue-400 hover:bg-white/10 hover:scale-105 transition-all cursor-default" data-category="programming">
+                                <i class="fab fa-python text-blue-400 text-base"></i>
+                                <span>Python</span>
+                                <span class="text-[10px] font-mono text-blue-400/70 bg-blue-400/10 px-1.5 py-0.5 rounded ml-1">Programming</span>
+                            </span>
+
+                            <span class="tool-badge flex items-center space-x-2.5 bg-white/5 border border-white/10 px-4 py-2.5 rounded-xl shadow-sm text-sm font-medium text-slate-300 hover:border-red-400 hover:bg-white/10 hover:scale-105 transition-all cursor-default" data-category="programming">
+                                <i class="fab fa-java text-red-500 text-base"></i>
+                                <span>Java</span>
+                                <span class="text-[10px] font-mono text-red-400/70 bg-red-400/10 px-1.5 py-0.5 rounded ml-1">Programming</span>
+                            </span>
+
+                            <!-- Web Development -->
+                            <span class="tool-badge flex items-center space-x-2.5 bg-white/5 border border-white/10 px-4 py-2.5 rounded-xl shadow-sm text-sm font-medium text-slate-300 hover:border-emerald-400 hover:bg-white/10 hover:scale-105 transition-all cursor-default" data-category="web">
+                                <i class="fa-solid fa-flask text-emerald-400 text-base"></i>
+                                <span>Flask</span>
+                                <span class="text-[10px] font-mono text-emerald-400/70 bg-emerald-400/10 px-1.5 py-0.5 rounded ml-1">Web Development</span>
                             </span>
                         </div>
                     </div>
