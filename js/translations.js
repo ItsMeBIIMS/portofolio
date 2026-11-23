@@ -49,7 +49,7 @@ const translations = {
         nav_works: "Projects",
         nav_contact: "Contact",
         hero_btn_project: "Projects",
-        hero_btn_contact: "Contact Me",
+        hero_btn_contact: "Contact",
         hero_degree: "Information Systems Graduate <span class='mx-1.5 opacity-40'>•</span> Tadulako University (Class of 2026)",
         hero_scroll: "Scroll down",
         about_intro: "Intro",
