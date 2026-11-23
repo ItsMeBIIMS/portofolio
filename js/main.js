@@ -111,3 +111,37 @@ if (document.readyState === 'loading') {
 } else {
     initScrollEffects();
 }
+
+// Navigasi Scroll Tanpa Menambahkan Hash di URL
+function initCleanAnchorScroll() {
+    document.addEventListener('click', (e) => {
+        const anchor = e.target.closest('a[href^="#"]');
+        if (!anchor) return;
+
+        const targetId = anchor.getAttribute('href');
+        if (!targetId || targetId === '#') return;
+
+        const targetEl = document.querySelector(targetId);
+        if (targetEl) {
+            e.preventDefault();
+            targetEl.scrollIntoView({ behavior: 'smooth' });
+
+            // Menutup menu mobile otomatis jika diklik dari layar HP
+            const mobileMenu = document.getElementById('mobile-menu');
+            if (mobileMenu && !mobileMenu.classList.contains('hidden')) {
+                mobileMenu.classList.add('hidden');
+            }
+
+            // Bersihkan hash di URL
+            if (window.location.hash) {
+                history.replaceState(null, '', window.location.pathname + window.location.search);
+            }
+        }
+    });
+}
+
+if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initCleanAnchorScroll);
+} else {
+    initCleanAnchorScroll();
+}
