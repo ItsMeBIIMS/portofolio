@@ -67,49 +67,49 @@
             </a>
         </div>
 
-        <!-- Siluet DFD -->
+        <!-- Siluet DFD / Data Pipeline di Ruang Kosong Bawah Tulisan -->
         <div class="w-full max-w-2xl mx-auto px-6 mt-12 -mb-[32vh] opacity-25 pointer-events-none select-none z-10 flex justify-center">
             <svg viewBox="0 0 600 280" class="w-full h-auto text-blue-400" fill="none" stroke="currentColor" stroke-width="1.5">
-                <!-- External (Data Source) -->
+                <!-- External Entity Kiri (Data Source) -->
                 <rect x="30" y="105" width="110" height="55" rx="6" stroke-dasharray="4 3" />
                 <line x1="30" y1="118" x2="140" y2="118" opacity="0.5" />
                 <circle cx="42" cy="111.5" r="2" fill="currentColor" />
                 <circle cx="50" cy="111.5" r="2" fill="currentColor" />
 
-                <!-- Panah dariProses 1 -->
+                <!-- Panah dari External Entity ke Proses 1 -->
                 <path d="M 140 132.5 L 210 132.5" />
                 <polygon points="215,132.5 206,128 206,137" fill="currentColor" />
 
-                <!-- Proses Utama DFD -->
+                <!-- Proses Utama DFD (Lingkaran Proses) -->
                 <circle cx="265" cy="132.5" r="48" />
                 <path d="M 222 115 L 308 115" opacity="0.6" />
                 <circle cx="265" cy="132.5" r="54" stroke-dasharray="3 4" opacity="0.5" />
 
-                <!-- Panah ke Data Store ) -->
+                <!-- Panah ke Data Store Atas (Database D1) -->
                 <path d="M 265 84.5 L 265 42 L 350 42" />
                 <polygon points="355,42 346,37.5 346,46.5" fill="currentColor" />
 
-                <!-- Simbol Data Store DFD -->
+                <!-- Simbol Data Store DFD (Dua Garis Sejajar Terbuka Kanan) -->
                 <path d="M 360 22 L 520 22" />
                 <path d="M 360 62 L 520 62" />
                 <line x1="385" y1="22" x2="385" y2="62" />
 
-                <!-- Panah dari Proses ke Output -->
+                <!-- Panah dari Proses ke Output / Dashboard Kanan -->
                 <path d="M 313 132.5 L 395 132.5" />
                 <polygon points="400,132.5 391,128 391,137" fill="currentColor" />
 
-                <!-- (Dashboard / Report) -->
+                <!-- External Entity Kanan (Dashboard / Report) -->
                 <rect x="405" y="95" width="145" height="75" rx="8" />
                 <rect x="420" y="135" width="14" height="22" rx="2" fill="currentColor" opacity="0.3" />
                 <rect x="442" y="122" width="14" height="35" rx="2" fill="currentColor" opacity="0.4" />
                 <rect x="464" y="112" width="14" height="45" rx="2" fill="currentColor" opacity="0.5" />
                 <polyline points="492,145 508,130 522,136 538,115" stroke-width="2" />
 
-                <!-- Panah ke Data Log / Archive -->
+                <!-- Panah ke Data Store Bawah (Log / Archive D2) -->
                 <path d="M 265 180.5 L 265 225 L 350 225" />
                 <polygon points="355,225 346,220.5 346,229.5" fill="currentColor" />
 
-                <!-- Simbol Data Store-->
+                <!-- Simbol Data Store Bawah -->
                 <path d="M 360 205 L 520 205" />
                 <path d="M 360 245 L 520 245" />
                 <line x1="385" y1="205" x2="385" y2="245" />
@@ -128,6 +128,39 @@
                 <div class="lg:col-span-4 space-y-3">
                     <span class="text-blue-400 font-bold tracking-wider text-xs uppercase" data-i18n="about_intro">Pengantar</span>
                     <h2 class="text-3xl font-extrabold text-white" data-i18n="about_title">Tentang Saya</h2>
+
+                    <!-- Info Singkat: Pendidikan Terakhir, Dasar Kejuruan, Domisili -->
+                    <div class="pt-5 mt-5 border-t border-white/10 space-y-4">
+                        <div class="flex items-start space-x-3.5">
+                            <div class="w-9 h-9 rounded-xl bg-white/5 border border-white/10 flex items-center justify-center text-blue-400 flex-shrink-0 mt-0.5">
+                                <i class="fa-solid fa-graduation-cap text-sm"></i>
+                            </div>
+                            <div>
+                                <span class="block text-[11px] font-semibold uppercase tracking-wider text-slate-400" data-i18n="about_edu_label">Pendidikan Terakhir</span>
+                                <p class="text-sm font-medium text-slate-200 leading-snug" data-i18n="about_edu_value">S1 Sistem Informasi — Universitas Tadulako</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start space-x-3.5">
+                            <div class="w-9 h-9 rounded-xl bg-white/5 border border-white/10 flex items-center justify-center text-blue-400 flex-shrink-0 mt-0.5">
+                                <i class="fa-solid fa-network-wired text-sm"></i>
+                            </div>
+                            <div>
+                                <span class="block text-[11px] font-semibold uppercase tracking-wider text-slate-400" data-i18n="about_voc_label">Dasar Kejuruan</span>
+                                <p class="text-sm font-medium text-slate-200 leading-snug" data-i18n="about_voc_value">Teknik Komputer dan Jaringan — SMKN 5 Palu</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start space-x-3.5">
+                            <div class="w-9 h-9 rounded-xl bg-white/5 border border-white/10 flex items-center justify-center text-blue-400 flex-shrink-0 mt-0.5">
+                                <i class="fa-solid fa-location-dot text-sm"></i>
+                            </div>
+                            <div>
+                                <span class="block text-[11px] font-semibold uppercase tracking-wider text-slate-400" data-i18n="about_dom_label">Domisili</span>
+                                <p class="text-sm font-medium text-slate-200 leading-snug" data-i18n="about_dom_value">Palu, Sulawesi Tengah</p>
+                            </div>
+                        </div>
+                    </div>
                 </div>
 
                 <!-- Deskripsi Diri-->
@@ -215,6 +248,11 @@
                                 <span>Flask</span>
                                 <span class="text-[10px] font-mono text-emerald-400/70 bg-emerald-400/10 px-1.5 py-0.5 rounded ml-1">Web Development</span>
                             </span>
+
+                            <span class="tool-badge flex items-center space-x-2.5 bg-white/5 border border-white/10 px-4 py-2.5 rounded-xl shadow-sm text-sm font-medium text-slate-300 hover:border-blue-400 hover:bg-white/10 hover:scale-105 transition-all cursor-default" data-category="web">
+                                <i class="fa-brands fa-laravel text-blue-400 text-base"></i>
+                                <span>Laravel</span>
+                                <span class="text-[10px] font-mono text-blue-400/70 bg-blue-400/10 px-1.5 py-0.5 rounded ml-1">Web Development</span>
                         </div>
                     </div>
                 </div>
@@ -239,11 +277,12 @@
        class="fixed bottom-6 right-6 z-50 w-11 h-11 rounded-full bg-white/5 hover:bg-white/15 backdrop-blur-md border border-white/20 hover:border-blue-400/60 text-white/70 hover:text-white flex items-center justify-center opacity-0 pointer-events-none translate-y-4 transition-all duration-300 hover:scale-110 active:scale-95">
         <i class="fa-solid fa-chevron-up text-sm"></i>
     </a>
-    
+
     <script src="js/translations.js"></script>
     <script src="js/templates.js"></script>
     <script src="js/tools.js"></script>
     <script src="js/main.js"></script>
+
     
 </body>
 </html>
