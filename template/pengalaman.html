@@ -1,0 +1,189 @@
+<!-- Pengalaman -->
+<section id="pengalaman" class="py-20 bg-slate-50 border-y border-slate-100 transition-colors duration-300">
+    <div class="max-w-7xl mx-auto px-6">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+            <!-- Sisi Kiri -->
+            <div class="lg:col-span-4 space-y-6 text-center lg:text-left">
+                <div class="space-y-3">
+                    <span class="text-blue-600 font-bold tracking-wider text-xs uppercase block" data-i18n="exp_badge">Perjalanan Saya</span>
+                    <h2 class="text-3xl font-extrabold text-slate-900" data-i18n="exp_title">Pengalaman</h2>
+                </div>
+
+                <!-- Tombol Filter (Hanya 2 Kategori, Selalu Stay di Magang/Kerja saat Awal) -->
+                <div class="inline-flex lg:flex flex-wrap justify-center lg:justify-start gap-2.5 pt-2" id="pengalaman-filters">
+                    <button type="button" data-filter="work" data-i18n="exp_filter_work" class="exp-filter-btn px-5 py-2.5 rounded-full text-xs font-bold transition-all bg-blue-600 text-white shadow-sm cursor-pointer">
+                        Karier
+                    </button>
+                    <button type="button" data-filter="campus" data-i18n="exp_filter_campus" class="exp-filter-btn px-5 py-2.5 rounded-full text-xs font-bold transition-all bg-white text-slate-600 border border-slate-200 hover:border-blue-300 hover:text-blue-600 cursor-pointer">
+                        Organisasi
+                    </button>
+                    <button type="button" data-filter="pelatihan" data-i18n="exp_filter_pelatihan" class="exp-filter-btn px-5 py-2.5 rounded-full text-xs font-bold transition-all bg-white text-slate-600 border border-slate-200 hover:border-blue-300 hover:text-blue-600 cursor-pointer">
+                        Pelatihan/sertifikat
+                    </button>
+                </div>
+            </div>
+
+            <!-- Sisi Kanan: Timeline Pengalaman -->
+            <div class="lg:col-span-8 space-y-8" id="pengalaman-list">
+                <!-- Pengalaman 1 (kerja/magang) -->
+                <div class="exp-card bg-white p-8 rounded-3xl border border-slate-100 shadow-sm hover:shadow-md transition-all" data-category="work">
+                    <div class="flex flex-wrap justify-between items-start gap-4 mb-4">
+                        <div>
+                            <span class="inline-block px-3 py-1 bg-blue-50 text-blue-600 rounded-full text-xs font-semibold mb-2" data-i18n="exp_job1_role">Junior Data Scientist</span>
+                            <h3 class="text-xl font-extrabold text-slate-900">PT. VINIX SEVEN AURUM</h3>
+                        </div>
+                        <a href="img/Sertifikat/BimaVinix.pdf" target="_blank" rel="noopener noreferrer" class="inline-flex items-center space-x-1.5 text-xs font-bold text-blue-600 hover:text-blue-700 transition-colors">
+                            <span data-i18n="exp_view_detail">Lihat Detail</span>
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                        </a>
+                    </div>
+                    <p class="text-slate-600 text-sm leading-relaxed text-justify" data-i18n="exp_job1_desc">
+                        Menangani pengolahan, analisis, visualisasi data, dan data storytelling, serta mendukung kebutuhan proyek sebagai Junior Data Scientist.
+                    </p>
+                </div>
+
+                <!-- Pengalaman 2 (kerja/magang) -->
+                <div class="exp-card bg-white p-8 rounded-3xl border border-slate-100 shadow-sm hover:shadow-md transition-all" data-category="work">
+                    <div class="flex justify-between items-start gap-4 mb-4">
+                        <div>
+                            <span class="inline-block px-3 py-1 bg-blue-50 text-blue-600 rounded-full text-xs font-semibold mb-2" data-i18n="exp_job2_role">Internship</span>
+                            <h3 class="text-xl font-extrabold text-slate-900 leading-tight">PT Telekomunikasi Indonesia, Tbk Witel Sulawesi Bagian Tengah</h3>
+                        </div>
+                        <a href="img/Sertifikat/BimaTelkom.pdf" target="_blank" rel="noopener noreferrer" class="flex-shrink-0 inline-flex items-center space-x-1.5 text-xs font-bold text-blue-600 hover:text-blue-700 transition-colors pt-1">
+                            <span data-i18n="exp_view_detail">Lihat Detail</span>
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                        </a>
+                    </div>
+                    <p class="text-slate-600 text-sm leading-relaxed text-justify" data-i18n="exp_job2_desc">
+                        Membantu mengelola dan menginput data, memantau laporan gangguan layanan pelanggan, serta berkontribusi mengembangkan Chatbot Telegram yang terintegrasi dengan grup untuk mengotomatisasi pelaporan pencapaian harian.
+                    </p>
+                </div>
+
+                <!-- Pengalaman 1 (kampus) -->
+                <div class="exp-card hidden bg-white p-8 rounded-3xl border border-slate-100 shadow-sm hover:shadow-md transition-all" data-category="campus">
+                    <div class="flex flex-wrap justify-between items-start gap-4 mb-4">
+                        <div class="max-w-lg">
+                            <span class="inline-block px-3 py-1 bg-blue-50 text-blue-600 rounded-full text-xs font-semibold mb-2" data-i18n="exp_job3_role">Kampus</span>
+                            <h3 class="text-xl font-extrabold text-slate-900 leading-tight">Himpunan Mahasiswa Teknik Informatika Universitas Tadulako</h3>
+                        </div>
+                        <div class="flex flex-wrap items-center gap-2">
+                            <span class="inline-flex items-center space-x-1.5 px-3 py-1 bg-slate-100 text-slate-600 rounded-full text-xs font-semibold flex-shrink-0">
+                                <i class="fa-regular fa-calendar text-blue-600"></i>
+                                <span>2022</span>
+                            </span>
+                        </div>
+                    </div>
+
+                    <p class="text-slate-600 text-sm leading-relaxed text-justify" data-i18n="exp_job3_desc">
+                        Menjadi anggota Himpunan Mahasiswa Teknik Informatika Universitas Tadulako pada Tahun 2022 
+                    </p>
+                </div>
+
+                <!-- Pengalaman 2 (Kampus) -->
+                <div class="exp-card hidden bg-white p-8 rounded-3xl border border-slate-100 shadow-sm hover:shadow-md transition-all" data-category="campus">
+                    <div class="flex flex-wrap justify-between items-start gap-4 mb-4">
+                        <div>
+                            <span class="inline-block px-3 py-1 bg-blue-50 text-blue-600 rounded-full text-xs font-semibold mb-2" data-i18n="exp_job4_role">Kampus</span>
+                            <h3 class="text-xl font-extrabold text-slate-900 leading-tight">Dewan Perwakilan Mahasiswa Fakultas Teknik</h3>
+                        </div>
+                        <div class="flex flex-wrap items-center gap-2">
+                            <span class="inline-flex items-center space-x-1.5 px-3 py-1 bg-slate-100 text-slate-600 rounded-full text-xs font-semibold flex-shrink-0">
+                                <i class="fa-regular fa-calendar text-blue-600"></i>
+                                <span>2024 - 2025</span>
+                            </span>
+                            <span class="inline-flex items-center space-x-1.5 px-3 py-1 bg-slate-100 text-slate-600 rounded-full text-xs font-semibold flex-shrink-0">
+                                <i class="fa-regular fa-calendar text-blue-600"></i>
+                                <span>2025 - 2026</span>
+                            </span>
+                        </div>
+                    </div>
+                    <p class="text-slate-600 text-sm leading-relaxed text-justify" data-i18n="exp_job4_desc">
+                        Menjadi anggota Dewan Perwakilan Mahasiswa Fakultas Teknik Universitas Tadulako periode 2024-2025 dan periode 2025-2026
+                    </p>
+                </div>
+
+                <!-- Pengalaman 3 (kampus) -->
+                <div class="exp-card hidden bg-white p-8 rounded-3xl border border-slate-100 shadow-sm hover:shadow-md transition-all" data-category="campus">
+                    <div class="flex flex-wrap justify-between items-start gap-4 mb-4">
+                        <div class="max-w-lg">
+                            <span class="inline-block px-3 py-1 bg-blue-50 text-blue-600 rounded-full text-xs font-semibold mb-2" data-i18n="exp_job5_role">Kampus</span>
+                            <h3 class="text-xl font-extrabold text-slate-900 leading-tight">Himpunan Mahasiswa Sistem Informasi Universitas Tadulako</h3>
+                        </div>
+                        <div class="flex flex-wrap items-center gap-2">
+                            <span class="inline-flex items-center space-x-1.5 px-3 py-1 bg-slate-100 text-slate-600 rounded-full text-xs font-semibold flex-shrink-0">
+                                <i class="fa-regular fa-calendar text-blue-600"></i>
+                                <span>2026</span>
+                            </span>
+                        </div>
+                    </div>
+                    <p class="text-slate-600 text-sm leading-relaxed text-justify" data-i18n="exp_job5_desc">
+                        Menjadi anggota Himpunan Mahasiswa Sistem Informasi Universitas Tadulako pada Tahun 2026
+                    </p>
+                </div>
+
+                <!-- Pengalaman 1 (Pelatihan)-->
+                <div class="exp-card hidden bg-white p-8 rounded-3xl border border-slate-100 shadow-sm hover:shadow-md transition-all" data-category="pelatihan">
+                    <div class="flex flex-wrap justify-between items-start gap-4 mb-4">
+                        <div class="max-w-lg">
+                            <span class="inline-block px-3 py-1 bg-blue-50 text-blue-600 rounded-full text-xs font-semibold mb-2" data-i18n="exp_job6_role">Jurusan Teknologi Informasi Universitas Tadulako</span>
+                            <h3 class="text-xl font-extrabold text-slate-900 leading-tight" data-i18n="exp_job6_title">Training of Trainer (Asisten Dosen)</h3>
+                        </div>
+                        <div class="flex flex-wrap items-center gap-2">
+                            <span class="inline-flex items-center space-x-1.5 px-3 py-1 bg-slate-100 text-slate-600 rounded-full text-xs font-semibold flex-shrink-0">
+                                <i class="fa-regular fa-calendar text-blue-600"></i>
+                                <span>2024</span>
+                            </span>
+                        </div>
+                    </div>    
+                </div>
+
+                <!-- Pengalaman 2 (Pelatihan)-->
+                <div class="exp-card hidden bg-white p-8 rounded-3xl border border-slate-100 shadow-sm hover:shadow-md transition-all" data-category="pelatihan">
+                    <div class="flex flex-wrap justify-between items-start gap-4 mb-4">
+                        <div class="max-w-lg">
+                            <span class="inline-block px-3 py-1 bg-blue-50 text-blue-600 rounded-full text-xs font-semibold mb-2" data-i18n="exp_job7_role">PT. VINIX SEVEN AURUM</span>
+                            <h3 class="text-xl font-extrabold text-slate-900 leading-tight" data-i18n="exp_job7_title">Teknologi Informasi Dan Komunikasi - Pelatihan Softskill "Keterlampilan AI Prompting untuk Profesional"</h3>
+                        </div>
+                        <div class="flex flex-wrap items-center gap-2">
+                            <span class="inline-flex items-center space-x-1.5 px-3 py-1 bg-slate-100 text-slate-600 rounded-full text-xs font-semibold flex-shrink-0">
+                                <i class="fa-regular fa-calendar text-blue-600"></i>
+                                <span>2025</span>
+                            </span>
+                        </div>
+                    </div>    
+                </div>
+
+                <!-- Pengalaman 3 (Pelatihan)-->
+                <div class="exp-card hidden bg-white p-8 rounded-3xl border border-slate-100 shadow-sm hover:shadow-md transition-all" data-category="pelatihan">
+                    <div class="flex flex-wrap justify-between items-start gap-4 mb-4">
+                        <div class="max-w-lg">
+                            <span class="inline-block px-3 py-1 bg-blue-50 text-blue-600 rounded-full text-xs font-semibold mb-2" data-i18n="exp_job8_role">PT. VINIX SEVEN AURUM</span>
+                            <h3 class="text-xl font-extrabold text-slate-900 leading-tight" data-i18n="exp_job8_title">Teknologi Informasi Dan Komunikasi - Pelatihan Softskill "Dunia Kerja Digital: Tantangan dan solusi dalam keamanan siber"</h3>
+                        </div>
+                        <div class="flex flex-wrap items-center gap-2">
+                            <span class="inline-flex items-center space-x-1.5 px-3 py-1 bg-slate-100 text-slate-600 rounded-full text-xs font-semibold flex-shrink-0">
+                                <i class="fa-regular fa-calendar text-blue-600"></i>
+                                <span>2025</span>
+                            </span>
+                        </div>
+                     </div>    
+                </div>
+
+                <!-- Pengalaman 3 (Pelatihan)-->
+                <div class="exp-card hidden bg-white p-8 rounded-3xl border border-slate-100 shadow-sm hover:shadow-md transition-all" data-category="pelatihan">
+                    <div class="flex flex-wrap justify-between items-start gap-4 mb-4">
+                        <div class="max-w-lg">
+                            <span class="inline-block px-3 py-1 bg-blue-50 text-blue-600 rounded-full text-xs font-semibold mb-2" data-i18n="exp_job9_role">PT. VINIX SEVEN AURUM</span>
+                            <h3 class="text-xl font-extrabold text-slate-900 leading-tight" data-i18n="exp_job9_title">Teknologi Informasi Dan Komunikasi - Pelatihan Softskill "Tingkatkan Penjualandengan AI: Cara Bisnis Bertahan di Era Digital"</h3>
+                        </div>
+                        <div class="flex flex-wrap items-center gap-2">
+                            <span class="inline-flex items-center space-x-1.5 px-3 py-1 bg-slate-100 text-slate-600 rounded-full text-xs font-semibold flex-shrink-0">
+                                <i class="fa-regular fa-calendar text-blue-600"></i>
+                                <span>2025</span>
+                            </span>
+                        </div>
+                     </div>    
+                </div>
+        </div>
+    </div>
+</section>
