@@ -15,30 +15,7 @@ Website portofolio pribadi yang menampilkan profil profesional, riwayat pengalam
 
 ---
 
-## 📂 Proyek yang Ditampilkan
-
-1. **Dashboard Visualisasi Data Karhutla** (`visualisasikarhutlah.png`)  
-   Analisis dan visualisasi interaktif sebaran titik panas serta dampak kebakaran hutan dan lahan untuk mendukung pengambilan keputusan berbasis data[cite: 6].
-2. **Telegram Bot Otomasi Laporan Harian** (`bottelegram.png`)  
-   Bot Telegram untuk mengotomatisasi alur pelaporan operasional dan pemantauan data secara *real-time*[cite: 6].
-3. **Sistem Website Sewa Apartemen (`sarp.png`)**  
-   Aplikasi web manajemen penyewaan unit apartemen berbasis **Laravel & MySQL** dengan fitur pengelolaan unit, pemesanan, dan laporan admin[cite: 6].
-4. **Sistem Pengarsipan Dokumen Dinas (`Pengarsipan.jpg`)**  
-   Aplikasi web pengarsipan surat masuk dan pengelolaan dokumen instansi berbasis **PHP Native & MySQL**[cite: 6].
-
----
-
 ## 🛠️ Teknologi yang Digunakan
 
 - **Frontend:** HTML5, CSS3 (`base.css`, `background.css`), Tailwind CSS, JavaScript (`main.js`, `templates.js`, `tools.js`, `translations.js`)[cite: 6]
 - **Icons & Styling:** Font Awesome
-- **Deployment & Hosting:** GitHub & Vercel
-
----
-
-
-## 🚀 Cara Menjalankan Secara Lokal
-
-1. **Clone repositori ini:**
-   ```bash
-   git clone [https://github.com/ItsMeBIIMS/nama-repo-portofolio.git](https://github.com/ItsMeBIIMS/nama-repo-portofolio.git)
