@@ -36,36 +36,6 @@ Website portofolio pribadi yang menampilkan profil profesional, riwayat pengalam
 
 ---
 
-## 📁 Struktur Direktori
-
-```text
-Portofolio/
-└── HTML/
-    ├── index.html                  # Halaman utama portofolio
-    ├── css/
-    │   ├── background.css          # Styling latar belakang & efek visual
-    │   └── base.css                # Styling dasar & tipografi
-    ├── cv/
-    │   └── BimaCV.pdf              # Dokumen Curriculum Vitae
-    ├── img/
-    │   ├── fotobebas1.jpeg         # Foto profil utama
-    │   ├── fotobebas2.jpeg         # Foto profil pendukung
-    │   ├── project/                # Tangkapan layar proyek unggulan
-    │   └── Sertifikat/             # Dokumen PDF sertifikat magang & pelatihan
-    ├── js/
-    │   ├── main.js                 # Logika interaksi utama halaman
-    │   ├── templates.js            # Pemuatan komponen template HTML
-    │   ├── tools.js                # Fungsi utilitas pendukung
-    │   └── translations.js         # Kamus terjemahan multi-bahasa
-    └── template/
-        ├── header.html             # Bagian navigasi & hero
-        ├── experience.html         # Bagian riwayat pengalaman
-        ├── project.html            # Bagian daftar proyek
-        ├── contact.html            # Bagian formulir & informasi kontak
-        └── footer.html             # Bagian footer halaman
-```[cite: 6]
-
----
 
 ## 🚀 Cara Menjalankan Secara Lokal
 
