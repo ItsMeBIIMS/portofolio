@@ -35,7 +35,7 @@ loadTemplate('template/header.html', 'header-placeholder').then(() => {
 });
 
 // Template Konten
-loadTemplate('template/experience.html', 'experience-placeholder');
+loadTemplate('template/pengalaman.html', 'pengalaman-placeholder');
 loadTemplate('template/project.html', 'project-placeholder');
 loadTemplate('template/contact.html', 'contact-placeholder');
 loadTemplate('template/footer.html', 'footer-placeholder');
