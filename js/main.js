@@ -141,6 +141,34 @@ function initCleanAnchorScroll() {
 }
 
 if (document.readyState === 'loading') {
+
+// Filter Pengalaman
+document.addEventListener("click", function (e) {
+    const btn = e.target.closest(".exp-filter-btn");
+    if (!btn) return;
+
+    const selectedCategory = btn.getAttribute("data-filter");
+    const allButtons = document.querySelectorAll(".exp-filter-btn");
+    const allCards = document.querySelectorAll(".exp-card");
+
+    allButtons.forEach((button) => {
+        if (button === btn) {
+            button.classList.remove("bg-white", "text-slate-600", "border", "border-slate-200", "hover:border-blue-300", "hover:text-blue-600");
+            button.classList.add("bg-blue-600", "text-white", "shadow-sm");
+        } else {
+            button.classList.remove("bg-blue-600", "text-white", "shadow-sm");
+            button.classList.add("bg-white", "text-slate-600", "border", "border-slate-200", "hover:border-blue-300", "hover:text-blue-600");
+        }
+    });
+
+    allCards.forEach((card) => {
+        if (card.getAttribute("data-category") === selectedCategory) {
+            card.classList.remove("hidden");
+        } else {
+            card.classList.add("hidden");
+        }
+    });
+});
     document.addEventListener('DOMContentLoaded', initCleanAnchorScroll);
 } else {
     initCleanAnchorScroll();
