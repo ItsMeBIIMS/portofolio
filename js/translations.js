@@ -127,6 +127,7 @@ const translations = {
         proj2_desc: "Telegram bot development project designed to streamline daily operational logs. Enables technicians to submit, receive, and aggregate daily achievements seamlessly through Python integration.",
         proj3_title: "Digital Document Archive Website",
         proj3_desc: "A web development project for data archiving using PHP Native and a MySQL database. This website is designed to streamline the management, storage, and retrieval of digital archives efficiently.",
+        proj4_title:"Apartment Rental Management System",
         proj4_desc: "Web-based apartment rental management system built with PHP and the Laravel framework. Designed to streamline unit management, bookings, payments, and rental administration efficiently.",
         contact_badge: "Contact",
         contact_title: "Contact Me",
