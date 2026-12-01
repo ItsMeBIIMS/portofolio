@@ -141,6 +141,10 @@ function initCleanAnchorScroll() {
 }
 
 if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initCleanAnchorScroll);
+} else {
+    initCleanAnchorScroll();
+}
 
 // Filter Pengalaman
 document.addEventListener("click", function (e) {
@@ -169,7 +173,19 @@ document.addEventListener("click", function (e) {
         }
     });
 });
-    document.addEventListener('DOMContentLoaded', initCleanAnchorScroll);
-} else {
-    initCleanAnchorScroll();
-}
+
+// Toggle Card Detail Matakuliah Praktikum
+document.addEventListener("click", function (e) {
+    const toggleBtn = e.target.closest("#btn-toggle-matkul");
+    if (!toggleBtn) return;
+
+    const detailCard = document.getElementById("card-detail-matkul");
+    const toggleIcon = document.getElementById("icon-toggle-matkul");
+
+    if (detailCard) {
+        detailCard.classList.toggle("hidden");
+    }
+    if (toggleIcon) {
+        toggleIcon.classList.toggle("rotate-180");
+    }
+});
