@@ -76,7 +76,7 @@ header.header-scrolled {
     color: #60a5fa !important;
 }
 .ikon-hijau {
-    color: #eb0924; /* Ubah ke #10b981 jika ingin hijau, cahayanya otomatis ikut */
+    color: #01fb37;
     font-size: 12px;
     border-radius: 50%;
     animation: nyala-berdenyut 1.8s infinite ease-in-out;
