@@ -75,7 +75,22 @@ header.header-scrolled {
 #mobile-menu a.text-blue-600 {
     color: #60a5fa !important;
 }
-.ikon-hijau{
-    color: #eb0924;
-    font-size:12px; 
+.ikon-hijau {
+    color: #eb0924; /* Ubah ke #10b981 jika ingin hijau, cahayanya otomatis ikut */
+    font-size: 12px;
+    border-radius: 50%;
+    animation: nyala-berdenyut 1.8s infinite ease-in-out;
+}
+
+@keyframes nyala-berdenyut {
+    0%, 100% {
+        opacity: 1;
+        filter: drop-shadow(0 0 4px currentColor) drop-shadow(0 0 8px currentColor);
+        transform: scale(1);
+    }
+    50% {
+        opacity: 0.75;
+        filter: drop-shadow(0 0 10px currentColor) drop-shadow(0 0 18px currentColor);
+        transform: scale(1.12);
+    }
 }
