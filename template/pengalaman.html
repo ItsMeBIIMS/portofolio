@@ -5,7 +5,7 @@
             <!-- Sisi Kiri -->
             <div class="lg:col-span-4 space-y-6 text-center lg:text-left">
                 <div class="space-y-3">
-                    <span class="text-blue-600 font-bold tracking-wider text-xs uppercase block" data-i18n="exp_badge">Perjalanan Saya</span>
+                    <span class="text-blue-600 font-bold tracking-wider text-xs uppercase block" data-i18n="exp_badge">Rekam Jejak</span>
                     <h2 class="text-3xl font-extrabold text-slate-900" data-i18n="exp_title">Pengalaman</h2>
                 </div>
 
@@ -75,7 +75,7 @@
                     </div>
 
                     <p class="text-slate-600 text-sm leading-relaxed text-justify" data-i18n="exp_job3_desc">
-                        Menjadi bagian dari Himpunan Mahasiswa Teknik Informatika Universitas Tadulako pada Tahun 2022 
+                        Menjadi anggota Himpunan Mahasiswa Teknik Informatika Universitas Tadulako pada Tahun 2022 
                     </p>
                 </div>
 
@@ -98,7 +98,7 @@
                         </div>
                     </div>
                     <p class="text-slate-600 text-sm leading-relaxed text-justify" data-i18n="exp_job4_desc">
-                        Menjadi bagian dari Dewan Perwakilan Mahasiswa Fakultas Teknik Universitas Tadulako  pada periode 2024-2025 dan periode 2025-2026
+                        Menjadi anggota Dewan Perwakilan Mahasiswa Fakultas Teknik Universitas Tadulako periode 2024-2025 dan periode 2025-2026
                     </p>
                 </div>
 
@@ -117,7 +117,7 @@
                         </div>
                     </div>
                     <p class="text-slate-600 text-sm leading-relaxed text-justify" data-i18n="exp_job5_desc">
-                        Menjadi bagian dari Himpunan Mahasiswa Sistem Informasi Universitas Tadulako pada Tahun 2026
+                        Menjadi anggota Himpunan Mahasiswa Sistem Informasi Universitas Tadulako pada Tahun 2026
                     </p>
                 </div>
 
@@ -134,7 +134,51 @@
                                 <span>2024</span>
                             </span>
                         </div>
-                    </div>    
+                    </div>
+
+                    <!-- Tombol Trigger Card Kecil -->
+                    <button type="button" id="btn-toggle-matkul" class="inline-flex items-center space-x-1.5 text-xs font-bold text-blue-600 hover:text-blue-500 transition-colors pt-1 cursor-pointer">
+                        <span data-i18n="exp_tot">Detail Matakuliah Praktikum</span>
+                        <i id="icon-toggle-matkul" class="fa-solid fa-chevron-down transition-transform duration-300"></i>
+                    </button>
+
+                    <div id="card-detail-matkul" class="hidden mt-4 p-4 rounded-2xl bg-slate-900/60 border border-white/10">
+                        <span class="block text-[11px] font-bold uppercase tracking-wider text-blue-400 mb-3">
+                            Matakuliah Praktikum yang Diampu:
+                        </span>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-xs text-slate-200">
+                            <div class="flex items-center justify-between gap-2 bg-white/5 px-3 py-2 rounded-xl border border-white/5">
+                                <div class="flex items-center space-x-2">
+                                    <i class="fa-solid fa-code text-blue-400"></i>
+                                    <span>Algoritma &amp; Pemrograman</span>
+                                </div>
+                                <span class="inline-flex items-center space-x-1.5 px-3 py-1 bg-slate-100 text-slate-600 rounded-full text-xs font-semibold flex-shrink-0">
+                                    <i class="fa-regular fa-calendar text-blue-600"></i>
+                                    <span>2024</span>
+                                </span>
+                            </div>
+                            <div class="flex items-center justify-between gap-2 bg-white/5 px-3 py-2 rounded-xl border border-white/5">
+                                <div class="flex items-center space-x-2">
+                                    <i class="fa-solid fa-diagram-project text-blue-400"></i>
+                                    <span data-i18n="sd_title">Struktur Data</span>
+                                </div>
+                                <span class="inline-flex items-center space-x-1.5 px-3 py-1 bg-slate-100 text-slate-600 rounded-full text-xs font-semibold flex-shrink-0">
+                                    <i class="fa-regular fa-calendar text-blue-600"></i>
+                                    <span>2025</span>
+                                </span>
+                            </div>
+                            <div class="flex items-center justify-between gap-2 bg-white/5 px-3 py-2 rounded-xl border border-white/5">
+                                <div class="flex items-center space-x-2">
+                                    <i class="fa-solid fa-cubes text-blue-400"></i>
+                                    <span data-i18n="oop_title">Pemrograman Berorientasi Objek</span>
+                                </div>
+                                <span class="inline-flex items-center space-x-1.5 px-3 py-1 bg-slate-100 text-slate-600 rounded-full text-xs font-semibold flex-shrink-0">
+                                    <i class="fa-regular fa-calendar text-blue-600"></i>
+                                    <span>2025</span>
+                                </span>
+                            </div>
+                        </div>
+                    </div>
                 </div>
 
                 <!-- Pengalaman 2 (Pelatihan)-->
