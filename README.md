@@ -11,7 +11,6 @@ Website portofolio pribadi yang menampilkan profil profesional, riwayat pengalam
 - **Desain Responsif & Minimalis:** Tampilan bersih menggunakan HTML5, CSS kustom, dan Tailwind CSS agar optimal di perangkat desktop maupun mobile.
 - **Dukungan Multi-Bahasa (`translations.js`):** Pergantian bahasa antarmuka secara dinamis.
 - **Navigasi & Komponen Modular:** Pemisahan bagian halaman (*Header*, *Experience*, *Project*, *Contact*, *Footer*) untuk kemudahan pemeliharaan kode.
-- **Pratinjau CV & Sertifikat Langsung:** Akses langsung dokumen CV (`BimaCV.pdf`) serta sertifikat pengalaman industri (`BimaTelkom.pdf` dan `BimaVinix.pdf`).
 
 ---
 ## 🛠️ Teknologi yang Digunakan
